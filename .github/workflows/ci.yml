@@ -1,0 +1,9 @@
+name:first pipeline
+on:
+ push:
+  branches:[main]
+jobs:
+ hello:
+  runs-on:windows-latest
+  steps:
+   -run:echo "Github Actions is working!"
